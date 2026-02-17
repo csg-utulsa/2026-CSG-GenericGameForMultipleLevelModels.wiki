@@ -14,7 +14,6 @@ Create a unity project that can automatically process multiple-level files into 
 
 * Editor tool creation for processing assets (3/12/26) 
 
-* Runtime tool creation for processing asset (3/24/26) 
 
 ## Deliverables (Individual Tasks): 
 
