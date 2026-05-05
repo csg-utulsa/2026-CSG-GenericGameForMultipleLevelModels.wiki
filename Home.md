@@ -1,24 +1,11 @@
-# Generic Game for Multiple Level Models (Ryan) 
+# Easy Level Tester
+Designing levels for games can be hard, but it shouldn't be hard to test them! This tool can be used to quickly generate a game around your level, allowing rapid prototyping.
 
-## Project Description: 
-
-Create a unity project that can automatically process multiple-level files into playable scenes. The goal of this project will be to explore the minimum viable product required for the level to work. 
-
-## Semester Milestones: 
-
-* Initial research (2/10/26) 
-
-* Project plan and Outline (2/10/26) 
-
-* Unity project creation (3/3/26) 
-
-* Editor tool creation for processing assets (3/12/26) 
-
-
-## Deliverables (Individual Tasks): 
-
-* Compile initial research on current market capabilities 
-
-* Create a simple core gameplay system 
-
-* Create Tools that can add all required components to a pre-made level 
+This tool supports:
+- Point and click interaction
+- Navigation that adheres to walkable or non navigable terrain
+- Weapon or Health Powerups
+- Enemy AI
+- Static or patrolling enemies
+- Combat
+- And more!
