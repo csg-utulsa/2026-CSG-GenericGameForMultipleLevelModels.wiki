@@ -12,3 +12,9 @@ This tool supports:
 - Static or patrolling enemies
 - Combat
 - And more!
+
+# Video Demo
+
+https://github.com/user-attachments/assets/430028d1-7ca8-496c-9581-6b44948828d4
+
+
